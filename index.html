@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akash Rawa | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.profile-img {
+  width: 130px;
+  border-radius: 50%;
+  margin-bottom: 25px;
+  margin-top: 20px;
+  border: 3px solid #38bdf8;
+}
+
+.hero h1 {
+  margin-top: 10px;
+  font-size: 2.5rem;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* Buttons */
+.buttons a {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #38bdf8;
+  color: black;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.buttons a:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+
+/* Sections */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  background: #1e293b;
+  padding: 10px;
+  margin: 8px;
+  border-radius: 20px;
+}
+
+/* Projects */
+.project-card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 15px auto;
+  width: 60%;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+/* Links */
+a {
+  color: #38bdf8;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 1s;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .project-card {
+    width: 90%;
+  }
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<header class="navbar">
+  <h2>Akash</h2>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero fade-in">
+  <img src="https://via.placeholder.com/150" class="profile-img">
+  <h1>Hi, I'm Akash 👋</h1>
+  <p>CSE (AI & ML) Student | Developer</p>
+
+  <div class="buttons">
+    <a href="https://github.com/akashrawa22" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/akash-rawa-b90316382/" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+<section id="about" class="section fade-in">
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science Engineering student specializing in AI & ML. 
+    Passionate about coding, problem-solving, and building real-world applications.
+  </p>
+</section>
+
+<section id="skills" class="section fade-in">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>C++</span>
+    <span>Python</span>
+    <span>DSA</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>AI/ML</span>
+  </div>
+</section>
+
+<section id="projects" class="section fade-in">
+  <h2>Projects</h2>
+
+  <div class="project-card">
+    <h3>Sorting Visualizer</h3>
+    <p>Visualizes sorting algorithms with animations.</p>
+    <a href="https://github.com/akashrawa22" target="_blank">View Code</a>
+  </div>
+
+  <div class="project-card">
+    <h3>Linked List Implementation</h3>
+    <p>Implemented singly, doubly, and circular linked lists in C++.</p>
+    <a href="https://github.com/akashrawa22" target="_blank">View Code</a>
+  </div>
+
+  <div class="project-card">
+    <h3>Student Management System</h3>
+    <p>Manage student records using file handling.</p>
+    <a href="https://github.com/akashrawa22" target="_blank">View Code</a>
+  </div>
+
+</section>
+
+<section id="contact" class="section fade-in">
+  <h2>Contact</h2>
+  <p>Email: akashrawa22@gmail.com</p>
+  <p><a href="https://github.com/akashrawa22">GitHub</a></p>
+  <p><a href="https://www.linkedin.com/in/akash-rawa-b90316382/">LinkedIn</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Akash Rawa</p>
+</footer>
+
+<script>
+const elements = document.querySelectorAll('.fade-in');
+
+window.addEventListener('scroll', () => {
+  elements.forEach(el => {
+    const position = el.getBoundingClientRect().top;
+    const screen = window.innerHeight;
+
+    if (position < screen - 100) {
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
